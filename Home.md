@@ -14,7 +14,7 @@ The project is saved into two files :
 ## Endpoint
 An endpoint defines a web service. It consists of :
 * A path
-* A method or verb {GET, POST, PUT, PATCH, DELETE}
+* A HTTP method : {GET, POST, PUT, PATCH, DELETE}
 * The request parameters
 * The response parameters
 
