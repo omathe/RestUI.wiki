@@ -23,3 +23,5 @@ The specification mode allows to define a endpoint (method, request parameters).
 
 The execution mode allows to overload the specifications or to add new request parameters.
 
+## Executing a web service
+To execute a web service you must be in execution mode. 
