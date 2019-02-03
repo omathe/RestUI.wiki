@@ -19,8 +19,7 @@ An endpoint defines a web service. It consists of :
 * The response parameters
 
 
-## Two modes
-The specification mode allows to define a endpoint
+## Specification and execution modes
+The specification mode allows to define a endpoint (method, request parameters).
+The execution mode allows to overload the specifications or to add new request parameters.
 
-## Project
-A project contains all the web services an
