@@ -3,6 +3,8 @@
 RestUI is a REST client written in JavaFX usable on desktop.
 It is multi platform (Windows, Linux, MAC)
 
+![RestUI](https://github.com/omathe/RestUI/blob/master/RestUI.png)
+
 # Features
 
 ## Project
